@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --turbopack --use-npm)",
+      "Read(//home/jitheswar/**)",
+      "Bash(npx create-next-app@latest cloud-app-temp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --turbopack --use-npm)",
+      "Bash(rm -rf /home/jitheswar/cloud-app-temp)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(DATABASE_URL=\"file:./dev.db\" npx prisma migrate dev --name init)",
+      "Bash(1 --debug)",
+      "Bash(node -e \"const { PrismaClient } = require\\(''@prisma/client''\\); const c = new PrismaClient\\(\\); console.log\\(''ok''\\)\")",
+      "Bash(node -e \"const m = require\\(''@prisma/adapter-libsql''\\); console.log\\(Object.keys\\(m\\)\\)\")",
+      "Bash(npx tsx:*)",
+      "Bash(npm ls:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx next:*)",
+      "Bash(node -e \"const z = require\\(''zod''\\); console.log\\(z.string ? ''v3-compat'' : ''no''\\); console.log\\(typeof z.email\\)\")",
+      "Bash(ls /home/jitheswar/Cloud-App/*.sh)"
+    ]
+  }
+}
